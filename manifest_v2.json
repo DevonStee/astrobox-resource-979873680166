@@ -105,6 +105,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "GAUDI",
+        "description": "## What's new\n\n- Added **Xiaomi Smart Band 9** and **REDMI Watch 5**\n\n## Supported devices\n\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 5 / 6\n\n## Description\n\nGAUDI — Gaudí broken-tile mosaic face, collage digits\n\nOriginal — Gaudí's broken tiles pieced into the Xiaomi Smart Band. I've always loved the ... in Gaudí's architecture...\n\nBlue-and-white broken-tile collage, bone-shaped mosaic digits, weekday and date in a round seal. On screen-on, sunlight sweeps across the tiles; the AOD keeps only the dark mosaic time\n\nFeel free to follow me on Xiaohongshu (RedNote) @叫我Brin就好. I'll mainly update resources on the AstroBox platform\n\nThis resource uses the Afdian platform linked with AstroBox and is a paid face resource\n\nUpdate: added a REDMI Watch 6 version"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
